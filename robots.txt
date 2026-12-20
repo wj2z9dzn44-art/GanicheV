@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wj2z9dzn44-art.github.io/GanicheV/sitemap.xml
